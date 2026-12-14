@@ -480,6 +480,7 @@ People Search Engines: search people by name/ phone number/ email id/ city
 •	https://www.spydialer.com/
 •	https://xlek.com/
 •	https://socialcatfish.com/
+•	https://usersearch.com/ — UserSearch supports manual username, email and phone research across public and premium data in one platform. Some username searches need no account; full access requires an account, and premium data is paid.
 •	https://pipl.com/
 •	https://webmii.com/
 •	https://www.familysearch.org/search/tree/name
