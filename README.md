@@ -71,6 +71,7 @@ _(Note: CEH and Sec+ have a bad reputation with cyber professionals as they are 
 13. IppSec | [Watch](https://www.youtube.com/@ippsec)
 14. HACKADAY | [Watch](https://www.youtube.com/@hackaday)
 15. Hacking Simplified | [Watch](https://www.youtube.com/@HackingSimplifiedAS)
+16. CSN CyberSecurity News (live 24/7 cyber news) | [Watch](https://www.youtube.com/@CyberSecurityNewsNetwork/live)
 
 🔱 Find good courses on [Udemy](https://www.udemy.com/) and [Coursera](https://www.coursera.org/).
 
