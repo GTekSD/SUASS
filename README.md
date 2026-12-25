@@ -1,6 +1,6 @@
 # SUASS - Secure ur Ass | Penetration Testing Notes
 
-![SUASS Logo](https://github.com/GTekSD/SUASS/assets/55411358/91eaf0d2-6c00-48e9-9dd1-b0e315230949) <!-- logo or banner here -->
+![SUASS_cover](https://github.com/user-attachments/assets/3d4d7b90-0ba9-4447-83f6-29239a35bdff) <!-- logo or banner here -->
 
 Welcome to the Secure ur Ass By Learning Cybersecurity repository! This is a comprehensive resource for cybersecurity professionals, students, beginners, and anyone interested in the field of cybersecurity. Here, you'll find a wide range of cybersecurity study materials to help you enhance your knowledge and skills.
 
@@ -71,6 +71,7 @@ _(Note: CEH and Sec+ have a bad reputation with cyber professionals as they are 
 13. IppSec | [Watch](https://www.youtube.com/@ippsec)
 14. HACKADAY | [Watch](https://www.youtube.com/@hackaday)
 15. Hacking Simplified | [Watch](https://www.youtube.com/@HackingSimplifiedAS)
+16. CSN CyberSecurity News | [Watch](https://www.youtube.com/@CyberSecurityNewsNetwork/live)
 
 🔱 Find good courses on [Udemy](https://www.udemy.com/) and [Coursera](https://www.coursera.org/).
 
